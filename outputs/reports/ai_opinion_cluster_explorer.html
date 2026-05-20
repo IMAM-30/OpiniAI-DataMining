@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Opinion Cluster Explorer</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #162033;
+      --muted: #607086;
+      --line: #d9e1ea;
+      --panel: #ffffff;
+      --soft: #f5f7fb;
+      --blue: #2563eb;
+      --green: #059669;
+      --amber: #d97706;
+      --red: #dc2626;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #eef3f8;
+      color: var(--ink);
+    }
+    header {
+      padding: 34px 28px 22px;
+      background: linear-gradient(135deg, #10233f 0%, #1e5aa7 58%, #11a37f 100%);
+      color: white;
+    }
+    header .wrap, main { max-width: 1180px; margin: 0 auto; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; opacity: .85; }
+    h1 { margin: 8px 0 8px; font-size: clamp(30px, 4vw, 54px); line-height: 1.02; }
+    header p { margin: 0; max-width: 760px; color: #d9ecff; font-size: 16px; }
+    main { padding: 22px 20px 46px; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(150px, 1fr));
+      gap: 12px;
+      margin-top: -42px;
+      margin-bottom: 22px;
+    }
+    .metric-card, .panel, .cluster-card, .rep-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 10px 25px rgba(28, 43, 64, .08);
+    }
+    .metric-card { padding: 16px; }
+    .metric-card span { display: block; color: var(--muted); font-size: 12px; }
+    .metric-card strong { display: block; margin-top: 5px; font-size: 26px; }
+    .section-title { margin: 26px 0 12px; display: flex; justify-content: space-between; gap: 16px; align-items: end; }
+    .section-title h2 { margin: 0; font-size: 22px; }
+    .section-title p { margin: 0; color: var(--muted); max-width: 620px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .panel { padding: 14px; overflow: hidden; }
+    img { display: block; width: 100%; height: auto; border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; }
+    th { color: var(--muted); font-weight: 700; background: var(--soft); }
+    tr.selected td { background: #eaf3ff; color: #0f3c8a; font-weight: 700; }
+    .cluster-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .cluster-card { padding: 16px; }
+    .cluster-k { color: var(--blue); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
+    .cluster-card h3 { margin: 7px 0 8px; font-size: 18px; }
+    .metric { font-size: 20px; font-weight: 800; margin: 0; }
+    .metric span { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .source-mix, .terms { color: var(--muted); }
+    .terms { font-size: 13px; line-height: 1.5; }
+    figure { margin: 0; background: white; border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+    figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; }
+    .rep-card { padding: 16px; }
+    .rep-card h3 { margin: 0 0 10px; }
+    .rep-card ol { margin: 0; padding-left: 22px; }
+    .rep-card li { margin: 0 0 10px; line-height: 1.45; }
+    .rep-card span { display: block; color: var(--green); font-size: 12px; font-weight: 800; margin-bottom: 3px; }
+    footer { color: var(--muted); margin-top: 28px; font-size: 13px; }
+    code { background: #e7edf5; padding: 2px 5px; border-radius: 4px; }
+    @media (max-width: 900px) {
+      .metrics, .grid-2, .grid-3, .cluster-grid { grid-template-columns: 1fr; }
+      .metrics { margin-top: 14px; }
+      header { padding-inline: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Data Mining Final Project</div>
+      <h1>AI Opinion Cluster Explorer</h1>
+      <p>Sistem sederhana untuk mengelompokkan opini publik tentang Artificial Intelligence memakai TF-IDF dan K-Means. Fokusnya clustering, bukan klasifikasi sentimen.</p>
+    </div>
+  </header>
+  <main>
+    <section class="metrics">
+      <div class="metric-card"><span>Total Data</span><strong>25,000</strong></div>
+      <div class="metric-card"><span>YouTube</span><strong>15,000</strong></div>
+      <div class="metric-card"><span>Reddit</span><strong>10,000</strong></div>
+      <div class="metric-card"><span>Cluster Terpilih</span><strong>k=6</strong></div>
+      <div class="metric-card"><span>Silhouette</span><strong>0.004</strong></div>
+    </section>
+
+    <section class="section-title">
+      <div>
+        <h2>Peta Opini</h2>
+        <p>Setiap titik adalah komentar. Warna menunjukkan cluster yang dibentuk dari kemiripan teks.</p>
+      </div>
+    </section>
+    <section class="grid-2">
+      <div class="panel"><img src="../charts/scatter_svd_cluster.png" alt="Peta opini AI" loading="lazy"></div>
+      <div class="panel"><img src="../charts/cluster_distribution.png" alt="Distribusi cluster" loading="lazy"></div>
+    </section>
+
+    <section class="section-title">
+      <div>
+        <h2>Ringkasan Cluster</h2>
+        <p>Nama cluster dibuat dari top terms dan contoh komentar representatif, sehingga tetap sesuai aturan unsupervised learning.</p>
+      </div>
+    </section>
+    <section class="cluster-grid">
+        <article class="cluster-card">
+          <div class="cluster-k">Cluster 0</div>
+          <h3>Masa Depan Manusia dan AI</h3>
+          <p class="metric">1,785 komentar <span>7.14%</span></p>
+          <p class="source-mix">YouTube 1,088 | Reddit 697</p>
+          <p class="terms">human, humans, jobs, replace, robots, work, world, future, intelligence, new</p>
+        </article>
+        
+
+        <article class="cluster-card">
+          <div class="cluster-k">Cluster 1</div>
+          <h3>Ekonomi dan Pengangguran</h3>
+          <p class="metric">3,790 komentar <span>15.16%</span></p>
+          <p class="source-mix">YouTube 1,650 | Reddit 2,140</p>
+          <p class="terms">money, unemployment, companies, economy, ubi, jobs, rich, buy, world, automation</p>
+        </article>
+        
+
+        <article class="cluster-card">
+          <div class="cluster-k">Cluster 2</div>
+          <h3>AI Menggantikan Pekerjaan</h3>
+          <p class="metric">2,634 komentar <span>10.54%</span></p>
+          <p class="source-mix">YouTube 458 | Reddit 2,176</p>
+          <p class="terms">jobs, taking, taking jobs, replaced, replacing, replace, robots, replacing jobs, automation, work</p>
+        </article>
+        
+
+        <article class="cluster-card">
+          <div class="cluster-k">Cluster 3</div>
+          <h3>Masa Depan Manusia dan AI: manusia, chatgpt, robot</h3>
+          <p class="metric">10,702 komentar <span>42.81%</span></p>
+          <p class="source-mix">YouTube 10,239 | Reddit 463</p>
+          <p class="terms">manusia, chatgpt, robot, belajar, sekarang, teknologi, data, mau, world, harus</p>
+        </article>
+        
+
+        <article class="cluster-card">
+          <div class="cluster-k">Cluster 4</div>
+          <h3>ChatGPT dan Platform AI</h3>
+          <p class="metric">561 komentar <span>2.24%</span></p>
+          <p class="source-mix">YouTube 537 | Reddit 24</p>
+          <p class="terms">gpt, chat gpt, chat, curhat, model, gpt gpt, curhat chat, manusia, free, models</p>
+        </article>
+        
+
+        <article class="cluster-card">
+          <div class="cluster-k">Cluster 5</div>
+          <h3>AI dan Pekerjaan Kreatif</h3>
+          <p class="metric">5,528 komentar <span>22.11%</span></p>
+          <p class="source-mix">YouTube 1,028 | Reddit 4,500</p>
+          <p class="terms">job, work, jobs, chatgpt, art, new, tech, career, company, say</p>
+        </article>
+        </section>
+
+    <section class="section-title">
+      <div>
+        <h2>Evaluasi Jumlah Cluster</h2>
+        <p>Nilai k dipilih dari gabungan Silhouette, Davies-Bouldin, dan keseimbangan distribusi cluster.</p>
+      </div>
+    </section>
+    <section class="grid-3">
+      <div class="panel"><img src="../charts/elbow_plot.png" alt="Elbow plot" loading="lazy"></div>
+      <div class="panel"><img src="../charts/silhouette_by_k.png" alt="Silhouette score" loading="lazy"></div>
+      <div class="panel"><img src="../charts/davies_bouldin_by_k.png" alt="Davies-Bouldin index" loading="lazy"></div>
+    </section>
+    <section class="panel" style="margin-top:14px">
+      <table>
+        <thead><tr><th>k</th><th>Inertia</th><th>Silhouette</th><th>DBI</th><th>Selection Score</th></tr></thead>
+        <tbody>
+        <tr class="">
+          <td>3</td>
+          <td>24,450.92</td>
+          <td>0.0040</td>
+          <td>4.9737</td>
+          <td>0.0183</td>
+        </tr>
+        
+
+        <tr class="">
+          <td>4</td>
+          <td>24,388.29</td>
+          <td>0.0040</td>
+          <td>4.1927</td>
+          <td>0.1644</td>
+        </tr>
+        
+
+        <tr class="">
+          <td>5</td>
+          <td>24,334.96</td>
+          <td>0.0049</td>
+          <td>4.3590</td>
+          <td>0.4036</td>
+        </tr>
+        
+
+        <tr class="selected">
+          <td>6</td>
+          <td>24,303.99</td>
+          <td>0.0045</td>
+          <td>3.8485</td>
+          <td>0.3871</td>
+        </tr>
+        
+
+        <tr class="">
+          <td>7</td>
+          <td>24,280.10</td>
+          <td>0.0046</td>
+          <td>3.9040</td>
+          <td>0.4430</td>
+        </tr>
+        
+
+        <tr class="">
+          <td>8</td>
+          <td>24,201.04</td>
+          <td>0.0057</td>
+          <td>3.4528</td>
+          <td>0.7912</td>
+        </tr>
+        
+
+        <tr class="">
+          <td>9</td>
+          <td>24,180.06</td>
+          <td>0.0058</td>
+          <td>3.6071</td>
+          <td>0.8328</td>
+        </tr>
+        
+
+        <tr class="">
+          <td>10</td>
+          <td>24,134.11</td>
+          <td>0.0062</td>
+          <td>3.3109</td>
+          <td>1.0000</td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section-title">
+      <div>
+        <h2>Top Terms per Cluster</h2>
+        <p>Kata/frasa dominan dari centroid K-Means untuk membantu penamaan cluster.</p>
+      </div>
+    </section>
+    <section class="grid-3">
+        <figure>
+          <img src="../charts/top_terms_cluster_0.png" alt="Top terms cluster 0" loading="lazy">
+          <figcaption>Cluster 0 - Masa Depan Manusia dan AI</figcaption>
+        </figure>
+        
+
+        <figure>
+          <img src="../charts/top_terms_cluster_1.png" alt="Top terms cluster 1" loading="lazy">
+          <figcaption>Cluster 1 - Ekonomi dan Pengangguran</figcaption>
+        </figure>
+        
+
+        <figure>
+          <img src="../charts/top_terms_cluster_2.png" alt="Top terms cluster 2" loading="lazy">
+          <figcaption>Cluster 2 - AI Menggantikan Pekerjaan</figcaption>
+        </figure>
+        
+
+        <figure>
+          <img src="../charts/top_terms_cluster_3.png" alt="Top terms cluster 3" loading="lazy">
+          <figcaption>Cluster 3 - Masa Depan Manusia dan AI: manusia, chatgpt, robot</figcaption>
+        </figure>
+        
+
+        <figure>
+          <img src="../charts/top_terms_cluster_4.png" alt="Top terms cluster 4" loading="lazy">
+          <figcaption>Cluster 4 - ChatGPT dan Platform AI</figcaption>
+        </figure>
+        
+
+        <figure>
+          <img src="../charts/top_terms_cluster_5.png" alt="Top terms cluster 5" loading="lazy">
+          <figcaption>Cluster 5 - AI dan Pekerjaan Kreatif</figcaption>
+        </figure>
+        </section>
+
+    <section class="section-title">
+      <div>
+        <h2>Komentar Representatif</h2>
+        <p>Contoh komentar yang paling dekat dengan centroid tiap cluster.</p>
+      </div>
+    </section>
+    <section class="grid-2">
+            <section class="rep-card">
+              <h3>Cluster 0 - Masa Depan Manusia dan AI</h3>
+              <ol>
+            <li>
+              <span>youtube | AI will replace jobs</span>
+              That’s why humans need to be replaced by AI !!!!
+            </li>
+            
+
+            <li>
+              <span>youtube | ChatGPT OpenAI artificial intelligence</span>
+              It won’t replace art cause it’s not human , humans make art 😊
+            </li>
+            
+
+            <li>
+              <span>youtube | AI will replace jobs</span>
+              Behind AI! Humans! Not Robot.
+            </li>
+            </ol>
+            </section>
+            
+            <section class="rep-card">
+              <h3>Cluster 1 - Ekonomi dan Pengangguran</h3>
+              <ol>
+            <li>
+              <span>reddit | AI unemployment</span>
+              He&#x27;s tearing down the system they built, but I don&#x27;t think he will be able to completely fix it all in 4 years with everybody working against him and there&#x27;s no way you can get all the money back they stole and made have legislation written that benifits them and all of congress they have in their pockets. He is going to put a stop to most of it being done anymore and them keep
+            </li>
+            
+
+            <li>
+              <span>reddit | AI unemployment</span>
+              Requiring people to move to either the middle of bum fuck nowhere to afford housing or the big cities to get paid properly or to work multiple jobs and hours longer than 40 just to meet the cost of living let alone be financially healthy enough to comfortably retire is the most obvious sign that the economy is clearly not doing a very good! GDP, inflation, unemployment. All the
+            </li>
+            
+
+            <li>
+              <span>reddit | robots replace jobs</span>
+              &amp;gt; I agree, but the lobbying against that would be intense. That&#x27;s why we need to elect parties that refuse corporate money and lobbyist influence. I&#x27;m a candidate for the Green Party and if a lobbyist tried to talk to me, I would tell him to fuck off. My campaign is only funded by the grassroots. &amp;gt; It does come from your job! I&#x27;m not seeing the difference between this and
+            </li>
+            </ol>
+            </section>
+            
+            <section class="rep-card">
+              <h3>Cluster 2 - AI Menggantikan Pekerjaan</h3>
+              <ol>
+            <li>
+              <span>reddit | AI take jobs</span>
+              And that why AI will never take our jobs
+            </li>
+            
+
+            <li>
+              <span>reddit | AI take jobs</span>
+              GUUUUUUUYS! AI IS GOING TO TAKE OUR JOBS!
+            </li>
+            
+
+            <li>
+              <span>youtube | AI will replace jobs</span>
+              But what are the 5 jobs???
+            </li>
+            </ol>
+            </section>
+            
+            <section class="rep-card">
+              <h3>Cluster 3 - Masa Depan Manusia dan AI: manusia, chatgpt, robot</h3>
+              <ol>
+            <li>
+              <span>youtube | AI will replace jobs</span>
+              El peor enemigo del hombre es el.hombre ...esto va a colapsar y volveremos a la agricultura ganadería y trueque
+            </li>
+            
+
+            <li>
+              <span>youtube | ChatGPT OpenAI artificial intelligence</span>
+              It would be the same
+            </li>
+            
+
+            <li>
+              <span>youtube | AI will replace jobs</span>
+              Maxitov is a real one
+            </li>
+            </ol>
+            </section>
+            
+            <section class="rep-card">
+              <h3>Cluster 4 - ChatGPT dan Platform AI</h3>
+              <ol>
+            <li>
+              <span>youtube | ChatGPT OpenAI artificial intelligence</span>
+              bring back chat gpt 4o
+            </li>
+            
+
+            <li>
+              <span>youtube | AI will replace jobs</span>
+              Tão preferindo o chat GPT aqui no Brasil doque ir num psicólogo
+            </li>
+            
+
+            <li>
+              <span>youtube | ChatGPT Indonesia</span>
+              chat gpt gk prnah menghakimi
+            </li>
+            </ol>
+            </section>
+            
+            <section class="rep-card">
+              <h3>Cluster 5 - AI dan Pekerjaan Kreatif</h3>
+              <ol>
+            <li>
+              <span>reddit | AI layoffs</span>
+              I will probably be the unpopular post and that’s ok. I’m almost 60. Months may never work for a huge Tech company but I started pursuing my love of Computer Science and Technology part time when I turned 51 yrs old. Why because I love everything about it all, it fascinates me and I think it’s important to know as much as we can about all of it. I did get a Business Administrati
+            </li>
+            
+
+            <li>
+              <span>reddit | generative AI jobs</span>
+              So there’s a few issues with AI, I can try to outline some of them here. AI can be used for so much, between writing, drawing, speaking, teaching, playing games, and more. One of these is obviously better than the rest, so I’m going to discount that for this argument. I’ll start with the writing. I think part of it is the same mentality people had when “machines started taking 
+            </li>
+            
+
+            <li>
+              <span>reddit | AI job loss</span>
+              It doesn&#x27;t help that straight talk has basically changed who your service is carried thru. There is always another way and they can say a lot but what they can do is different. I know the plan you are referring to I believe. They stated one platinum plan that covers 60 days after activation of device. They will try to leverage this but for the cost of the plan get a better phon
+            </li>
+            </ol>
+            </section>
+            </section>
+
+    <footer>
+      Dataset clustered: <code>data/clean/final_comments_25k_with_clusters.csv</code><br>
+      Metadata ringkas: <code>{&quot;total_rows&quot;: 25000, &quot;youtube_rows&quot;: 15000, &quot;reddit_rows&quot;: 10000, &quot;best_k&quot;: 6, &quot;silhouette_score&quot;: 0.0045, &quot;davies_bouldin_index&quot;: 3.8485}</code>
+    </footer>
+  </main>
+</body>
+</html>

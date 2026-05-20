@@ -1,0 +1,137 @@
+2026-05-18T23:55:35 [start] method=youtube-comment-downloader target_raw=35000 output=/Users/imamhudzaifah/Documents/Semester 5/Semester 6/Data Mining/DataMining-TugasAkhir/data/raw/youtube_comments_raw.csv
+2026-05-18T23:55:35 [resume] existing_rows=0 existing_unique_ids=0
+2026-05-18T23:55:35 [video] start video_id=UclrVWafRAI reported_comments=60000 title='The AI Safety Expert: These Are The Only 5 Jobs That Will Remain In 2030! - Dr. Roman Yamp'
+2026-05-18T23:58:06 [video] done video_id=UclrVWafRAI new_rows=2934
+2026-05-18T23:58:06 [video] start video_id=MYB0SVTGRj4 reported_comments=14000 title="If AI Takes All Of Our Jobs... Who's Going To Buy Everything?"
+2026-05-19T00:00:11 [video] done video_id=MYB0SVTGRj4 new_rows=3000
+2026-05-19T00:00:11 [video] start video_id=R6mTUK_yPKw reported_comments=9900 title='Yes, AI Will Take Your Job. But What Happens NEXT Is Worse'
+2026-05-19T00:02:12 [video] done video_id=R6mTUK_yPKw new_rows=2938
+2026-05-19T00:02:12 [video] start video_id=YaM-Y8RT4us reported_comments=5300 title='MENGAPA PARA PAKAR AI MULAI KETAKUTAN DENGAN AI??'
+2026-05-19T00:03:17 [video] done video_id=YaM-Y8RT4us new_rows=1544
+2026-05-19T00:03:17 [video] start video_id=GCjmK66x_Yk reported_comments=2700 title='AI Experts: These Are The Only 5 Jobs That Will Remain in 2030!'
+2026-05-19T00:04:54 [video] done video_id=GCjmK66x_Yk new_rows=1798
+2026-05-19T00:04:54 [video] start video_id=0lwftepuvYA reported_comments=2400 title='AI Will Replace White Collar Jobs in 12 Months? The Truth No One Explains'
+2026-05-19T00:11:03 [video] done video_id=0lwftepuvYA new_rows=2206
+2026-05-19T00:11:04 [video] start video_id=SrH4EW9GFh8 reported_comments=2300 title='Curhat ke ChatGPT? Nyaman tapi Berisiko, Anda Bisa Digugat | Liputan 6'
+2026-05-19T00:12:09 [video] done video_id=SrH4EW9GFh8 new_rows=1468
+2026-05-19T00:12:09 [video] start video_id=WLmY9icEOQk reported_comments=1600 title='Aku membuat AI dari nol.'
+2026-05-19T00:13:17 [video] done video_id=WLmY9icEOQk new_rows=1415
+2026-05-19T00:13:17 [video] start video_id=_FcHPrRY5zg reported_comments=1400 title='AI Sama Sekali Enggak Seperti yang Kalian Kira (ft. Maudy Ayunda)'
+2026-05-19T00:14:19 [video] done video_id=_FcHPrRY5zg new_rows=1321
+2026-05-19T00:14:19 [video] start video_id=qflh4GKbmVQ reported_comments=1400 title='Economist explains what happens after AI takes all jobs'
+2026-05-19T00:14:49 [video] error video_id=qflh4GKbmVQ error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:14:49 [video] done video_id=qflh4GKbmVQ new_rows=605
+2026-05-19T00:14:49 [video] start video_id=EGskcTRnLJ0 reported_comments=1300 title='Why AI Might Not Replace Your Job After All'
+2026-05-19T00:14:51 [video] error video_id=EGskcTRnLJ0 error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:14:51 [video] done video_id=EGskcTRnLJ0 new_rows=1
+2026-05-19T00:14:51 [video] start video_id=aey4xkrz7zE reported_comments=1200 title='Hati-Hati Pengangguran Karena AI'
+2026-05-19T00:14:52 [video] error video_id=aey4xkrz7zE error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:14:52 [video] done video_id=aey4xkrz7zE new_rows=1
+2026-05-19T00:14:52 [video] start video_id=u1eq0rxYpVk reported_comments=1100 title='Kenapa AI Selalu Menganggap Islam Agama Yang Benar? Menguji Jawaban ChatGPT Tentang Ketuha'
+2026-05-19T00:14:54 [video] error video_id=u1eq0rxYpVk error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:14:54 [video] done video_id=u1eq0rxYpVk new_rows=1
+2026-05-19T00:14:54 [video] start video_id=p1yCOdp2vs0 reported_comments=905 title='Jobs AI Will Never Replace, Study Finds'
+2026-05-19T00:14:56 [video] error video_id=p1yCOdp2vs0 error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:14:56 [video] done video_id=p1yCOdp2vs0 new_rows=1
+2026-05-19T00:14:56 [video] start video_id=p_kF_SDB0-c reported_comments=828 title='How AI is changing the job market - What in the World podcast, BBC World Service'
+2026-05-19T00:14:58 [video] error video_id=p_kF_SDB0-c error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:14:58 [video] done video_id=p_kF_SDB0-c new_rows=1
+2026-05-19T00:14:58 [video] start video_id=nzAG99YVd14 reported_comments=672 title='Top 20 Jobs AI Will Replace'
+2026-05-19T00:14:59 [video] error video_id=nzAG99YVd14 error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:14:59 [video] done video_id=nzAG99YVd14 new_rows=1
+2026-05-19T00:14:59 [video] start video_id=v5skA_fUrQ4 reported_comments=616 title='Sejarah Lengkap Perkembangan Artificial Intelligence'
+2026-05-19T00:15:01 [video] error video_id=v5skA_fUrQ4 error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:01 [video] done video_id=v5skA_fUrQ4 new_rows=1
+2026-05-19T00:15:01 [video] start video_id=NnGB0Hhm8Yg reported_comments=571 title='Era Agentic AI Dimulai. Solusi atau Bencana Industri?'
+2026-05-19T00:15:02 [video] error video_id=NnGB0Hhm8Yg error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:02 [video] done video_id=NnGB0Hhm8Yg new_rows=1
+2026-05-19T00:15:02 [video] start video_id=KUYzB7ETb94 reported_comments=495 title='Robot dan Ai Akan Gantikan Jutaan Pekerjaan Di Indonesia'
+2026-05-19T00:15:04 [video] error video_id=KUYzB7ETb94 error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:04 [video] done video_id=KUYzB7ETb94 new_rows=1
+2026-05-19T00:15:04 [video] start video_id=L1WaVEi7ePI reported_comments=457 title='5 Tools AI Bikin Kerjaan 5x Lebih Cepet'
+2026-05-19T00:15:05 [video] error video_id=L1WaVEi7ePI error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:05 [video] done video_id=L1WaVEi7ePI new_rows=1
+2026-05-19T00:15:05 [video] start video_id=TO3NFnTmItc reported_comments=448 title='Penjelasan Semua Chat AI Sesuai Fungsi dan Kebutuhan'
+2026-05-19T00:15:07 [video] error video_id=TO3NFnTmItc error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:07 [video] done video_id=TO3NFnTmItc new_rows=1
+2026-05-19T00:15:07 [video] start video_id=UYp32dGr5X8 reported_comments=443 title='Mengenal Artificial Intelligence (Kecerdasan Buatan) - Kuliah AI #01'
+2026-05-19T00:15:08 [video] error video_id=UYp32dGr5X8 error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:08 [video] done video_id=UYp32dGr5X8 new_rows=1
+2026-05-19T00:15:08 [video] start video_id=dfsetIwXj0E reported_comments=443 title='Tes Kecerdasan Ai ChatGPT Pakai Bahasa Indonesia'
+2026-05-19T00:15:11 [video] error video_id=dfsetIwXj0E error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:11 [video] done video_id=dfsetIwXj0E new_rows=1
+2026-05-19T00:15:11 [video] start video_id=dePCXPtZydE reported_comments=373 title='HAPUS CHATGPT & GEMINI?! | Belajar AI dari 0 di 2026'
+2026-05-19T00:15:12 [video] error video_id=dePCXPtZydE error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:12 [video] done video_id=dePCXPtZydE new_rows=1
+2026-05-19T00:15:12 [video] start video_id=xOipGhO6LZE reported_comments=320 title='Magnus Carlsen VS ChatGPT, Siapa yang Menang?'
+2026-05-19T00:15:13 [video] error video_id=xOipGhO6LZE error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:13 [video] done video_id=xOipGhO6LZE new_rows=1
+2026-05-19T00:15:13 [video] start video_id=4Fj6-_80h9s reported_comments=310 title='BELAJAR PROMPT AI CHATGPT 5.0 (UPDATE TERBARU 2026)'
+2026-05-19T00:15:15 [video] error video_id=4Fj6-_80h9s error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:15 [video] done video_id=4Fj6-_80h9s new_rows=1
+2026-05-19T00:15:16 [video] start video_id=bECAJzpqHVM reported_comments=293 title='PEKERJAAN YANG TIDAK BISA DIGANTIKAN AI!'
+2026-05-19T00:15:17 [video] error video_id=bECAJzpqHVM error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:17 [video] done video_id=bECAJzpqHVM new_rows=1
+2026-05-19T00:15:17 [video] start video_id=bSzDNwB7YSw reported_comments=242 title='Pekerjaan yang Tidak Akan Digantikan AI'
+2026-05-19T00:15:19 [video] error video_id=bSzDNwB7YSw error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:19 [video] done video_id=bSzDNwB7YSw new_rows=1
+2026-05-19T00:15:19 [video] start video_id=acpeDde695g reported_comments=216 title='HIDUP AKU DIATUR AI CHAT GPT SEHARIAN!!'
+2026-05-19T00:15:21 [video] error video_id=acpeDde695g error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:21 [video] done video_id=acpeDde695g new_rows=1
+2026-05-19T00:15:21 [video] start video_id=L8lfn7iiLok reported_comments=201 title='chatGPT meramal KEHANCURAN Indonesia ?!!'
+2026-05-19T00:15:22 [video] error video_id=L8lfn7iiLok error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:22 [video] done video_id=L8lfn7iiLok new_rows=1
+2026-05-19T00:15:23 [video] start video_id=6Pk2sV9oqV4 reported_comments=167 title='ChatGPT vs Claude vs Gemini vs 2 AI lainnya - Bagusan Mana??'
+2026-05-19T00:15:24 [video] error video_id=6Pk2sV9oqV4 error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:24 [video] done video_id=6Pk2sV9oqV4 new_rows=1
+2026-05-19T00:15:24 [video] start video_id=X6Tj2PT41v8 reported_comments=150 title='Kecerdasan Artifisial: Apa Itu AI (Artificial Intelligence)?'
+2026-05-19T00:15:26 [video] error video_id=X6Tj2PT41v8 error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:26 [video] done video_id=X6Tj2PT41v8 new_rows=1
+2026-05-19T00:15:26 [video] start video_id=G84ZyHQ3CY8 reported_comments=149 title='Suka Duka Pake ChatGPT Plus.. | Apa Kekurangan ChatGPT Plus?'
+2026-05-19T00:15:27 [video] error video_id=G84ZyHQ3CY8 error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:27 [video] done video_id=G84ZyHQ3CY8 new_rows=1
+2026-05-19T00:15:27 [video] start video_id=DHbDOOccQXI reported_comments=129 title='STOP Pakai ChatGPT NGASAL! Rahasia Maksimalkan Model GPT Biar Kerjaan Kamu Selesai 10x  Le'
+2026-05-19T00:15:29 [video] error video_id=DHbDOOccQXI error=BrokenPipeError: [Errno 32] Broken pipe
+2026-05-19T00:15:29 [video] done video_id=DHbDOOccQXI new_rows=1
+2026-05-19T00:19:55 [start] method=youtube-comment-downloader target_raw=35000 output=/Users/imamhudzaifah/Documents/Semester 5/Semester 6/Data Mining/DataMining-TugasAkhir/data/raw/youtube_comments_raw.csv
+2026-05-19T00:19:55 [resume] existing_rows=26170 existing_unique_ids=19253
+2026-05-19T00:19:55 [video] start video_id=UclrVWafRAI reported_comments=60000 title='The AI Safety Expert: These Are The Only 5 Jobs That Will Remain In 2030! - Dr. Roman Yamp'
+2026-05-19T00:23:00 [start] method=youtube-comment-downloader target_raw=35000 output=/Users/imamhudzaifah/Documents/Semester 5/Semester 6/Data Mining/DataMining-TugasAkhir/data/raw/youtube_comments_raw.csv
+2026-05-19T00:23:00 [resume] existing_rows=19253 existing_unique_ids=19253
+2026-05-19T00:23:00 [video] start video_id=hmtuvNfytjM reported_comments=9400 title="Sam Altman Shows Me GPT 5... And What's Next"
+2026-05-19T00:25:02 [video] done video_id=hmtuvNfytjM new_rows=2734
+2026-05-19T00:25:02 [video] start video_id=5MWT_doo68k reported_comments=4100 title="OpenAI's Sam Altman Talks ChatGPT, AI Agents and Superintelligence - Live at TED2025"
+2026-05-19T00:26:16 [video] done video_id=5MWT_doo68k new_rows=1520
+2026-05-19T00:26:16 [video] start video_id=boJG84Jcf-4 reported_comments=2000 title='Introducing GPT-5'
+2026-05-19T00:27:22 [video] done video_id=boJG84Jcf-4 new_rows=1342
+2026-05-19T00:27:22 [video] start video_id=AXn2XVLf7d0 reported_comments=1800 title='How To Use ChatGPT by OpenAI For Beginners'
+2026-05-19T00:28:24 [video] done video_id=AXn2XVLf7d0 new_rows=1267
+2026-05-19T00:28:24 [video] start video_id=qflh4GKbmVQ reported_comments=1400 title='Economist explains what happens after AI takes all jobs'
+2026-05-19T00:29:14 [video] done video_id=qflh4GKbmVQ new_rows=558
+2026-05-19T00:29:14 [video] start video_id=EGskcTRnLJ0 reported_comments=1300 title='Why AI Might Not Replace Your Job After All'
+2026-05-19T00:30:10 [video] done video_id=EGskcTRnLJ0 new_rows=1030
+2026-05-19T00:30:10 [video] start video_id=aey4xkrz7zE reported_comments=1200 title='Hati-Hati Pengangguran Karena AI'
+2026-05-19T00:31:23 [video] done video_id=aey4xkrz7zE new_rows=1206
+2026-05-19T00:31:23 [video] start video_id=u1eq0rxYpVk reported_comments=1100 title='Kenapa AI Selalu Menganggap Islam Agama Yang Benar? Menguji Jawaban ChatGPT Tentang Ketuha'
+2026-05-19T00:31:59 [video] done video_id=u1eq0rxYpVk new_rows=822
+2026-05-19T00:31:59 [video] start video_id=o5MutYFWsM8 reported_comments=952 title="What is ChatGPT? OpenAI's Chat GPT Explained"
+2026-05-19T00:32:32 [video] done video_id=o5MutYFWsM8 new_rows=700
+2026-05-19T00:32:32 [video] start video_id=p1yCOdp2vs0 reported_comments=905 title='Jobs AI Will Never Replace, Study Finds'
+2026-05-19T00:33:14 [video] done video_id=p1yCOdp2vs0 new_rows=741
+2026-05-19T00:33:14 [video] start video_id=p_kF_SDB0-c reported_comments=828 title='How AI is changing the job market - What in the World podcast, BBC World Service'
+2026-05-19T00:33:33 [video] done video_id=p_kF_SDB0-c new_rows=468
+2026-05-19T00:33:33 [video] start video_id=nzAG99YVd14 reported_comments=672 title='Top 20 Jobs AI Will Replace'
+2026-05-19T00:34:03 [video] done video_id=nzAG99YVd14 new_rows=612
+2026-05-19T00:34:03 [video] start video_id=sWkGomJ3TLI reported_comments=647 title='Introducing ChatGPT Images 2.0'
+2026-05-19T00:34:29 [video] done video_id=sWkGomJ3TLI new_rows=559
+2026-05-19T00:34:29 [video] start video_id=v5skA_fUrQ4 reported_comments=616 title='Sejarah Lengkap Perkembangan Artificial Intelligence'
+2026-05-19T00:34:55 [video] done video_id=v5skA_fUrQ4 new_rows=562
+2026-05-19T00:34:55 [video] start video_id=NnGB0Hhm8Yg reported_comments=571 title='Era Agentic AI Dimulai. Solusi atau Bencana Industri?'
+2026-05-19T00:35:16 [video] done video_id=NnGB0Hhm8Yg new_rows=516
+2026-05-19T00:35:16 [video] start video_id=-7JSa_luc6k reported_comments=518 title='This is ChatGPT Images 2.0'
+2026-05-19T00:35:36 [video] done video_id=-7JSa_luc6k new_rows=458
+2026-05-19T00:35:36 [video] start video_id=KUYzB7ETb94 reported_comments=495 title='Robot dan Ai Akan Gantikan Jutaan Pekerjaan Di Indonesia'
+2026-05-19T00:36:03 [video] done video_id=KUYzB7ETb94 new_rows=451
+2026-05-19T00:36:03 [video] start video_id=L1WaVEi7ePI reported_comments=457 title='5 Tools AI Bikin Kerjaan 5x Lebih Cepet'
+2026-05-19T00:36:15 [video] done video_id=L1WaVEi7ePI new_rows=201
+2026-05-19T00:36:15 [finish] final_rows=35000 new_rows=15747 output=/Users/imamhudzaifah/Documents/Semester 5/Semester 6/Data Mining/DataMining-TugasAkhir/data/raw/youtube_comments_raw.csv

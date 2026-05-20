@@ -1,0 +1,10 @@
+metric,value
+raw_rows,35000
+raw_unique_comment_id,35000
+raw_video_sources,41
+clean_rows,31124
+clean_unique_comment_id,31124
+clean_video_sources,40
+removed_during_cleaning,3876
+minimum_required_clean_rows,25000
+clean_rows_above_requirement,6124

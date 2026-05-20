@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+wordcloud
+Sastrawi
+google-api-python-client
+python-dotenv
+tqdm
+beautifulsoup4
+regex
+youtube-comment-downloader
+yt-dlp

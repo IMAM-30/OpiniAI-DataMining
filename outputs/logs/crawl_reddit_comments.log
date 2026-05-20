@@ -1,0 +1,203 @@
+2026-05-19T15:16:33 [start] method=pullpush-comment-search queries=20 target_raw=50 existing_rows=0 output=/Users/imamhudzaifah/Documents/Semester 5/Semester 6/Data Mining/DataMining-TugasAkhir/data/raw/reddit_comments_raw.csv
+2026-05-19T15:16:55 [page] query='AI replace jobs' items=25 new_rows=25 total_rows=25 before=1747583394 empty_pages=0
+2026-05-19T15:17:12 [page] query='AI replacing jobs' items=25 new_rows=18 total_rows=43 before=1747327937 empty_pages=0
+2026-05-19T15:17:31 [page] query='AI taking jobs' items=25 new_rows=7 total_rows=50 before=1747441244 empty_pages=0
+2026-05-19T15:17:32 [finish] final_rows=50 new_rows=50 output=/Users/imamhudzaifah/Documents/Semester 5/Semester 6/Data Mining/DataMining-TugasAkhir/data/raw/reddit_comments_raw.csv
+2026-05-19T15:18:52 [start] method=pullpush-comment-search queries=20 target_raw=15000 existing_rows=50 output=/Users/imamhudzaifah/Documents/Semester 5/Semester 6/Data Mining/DataMining-TugasAkhir/data/raw/reddit_comments_raw.csv
+2026-05-19T15:18:55 [page] query='AI replace jobs' items=100 new_rows=82 total_rows=132 before=1747279736 empty_pages=0
+2026-05-19T15:19:01 [page] query='AI replacing jobs' items=100 new_rows=96 total_rows=228 before=1746688203 empty_pages=0
+2026-05-19T15:19:06 [page] query='AI taking jobs' items=100 new_rows=94 total_rows=322 before=1746894312 empty_pages=0
+2026-05-19T15:19:10 [page] query='AI take jobs' items=100 new_rows=73 total_rows=395 before=1747426425 empty_pages=0
+2026-05-19T15:19:15 [page] query='AI job loss' items=100 new_rows=92 total_rows=487 before=1746699543 empty_pages=0
+2026-05-19T15:19:21 [page] query='AI unemployment' items=100 new_rows=87 total_rows=574 before=1746701798 empty_pages=0
+2026-05-19T15:19:24 [page] query='artificial intelligence jobs' items=100 new_rows=96 total_rows=670 before=1746135060 empty_pages=0
+2026-05-19T15:19:29 [page] query='automation unemployment' items=100 new_rows=88 total_rows=758 before=1746144314 empty_pages=0
+2026-05-19T15:19:33 [page] query='automation replace jobs' items=100 new_rows=70 total_rows=828 before=1746609189 empty_pages=0
+2026-05-19T15:19:37 [page] query='ChatGPT replace jobs' items=100 new_rows=87 total_rows=915 before=1745965224 empty_pages=0
+2026-05-19T15:19:40 [page] query='ChatGPT jobs' items=100 new_rows=74 total_rows=989 before=1746920113 empty_pages=0
+2026-05-19T15:19:57 [page] query='ChatGPT job loss' items=100 new_rows=93 total_rows=1082 before=1744741256 empty_pages=0
+2026-05-19T15:20:02 [page] query='generative AI jobs' items=100 new_rows=81 total_rows=1163 before=1746394251 empty_pages=0
+2026-05-19T15:20:07 [page] query='AI layoffs' items=100 new_rows=90 total_rows=1253 before=1746777757 empty_pages=0
+2026-05-19T15:20:11 [page] query='AI workforce' items=100 new_rows=77 total_rows=1330 before=1746848705 empty_pages=0
+2026-05-19T15:20:14 [page] query='AI career' items=100 new_rows=86 total_rows=1416 before=1747453432 empty_pages=0
+2026-05-19T15:20:25 [page] query='robots replace jobs' items=100 new_rows=78 total_rows=1494 before=1746466692 empty_pages=0
+2026-05-19T15:20:29 [page] query='AI menggantikan pekerjaan' items=19 new_rows=19 total_rows=1513 before=1588592518 empty_pages=0
+2026-05-19T15:20:31 [page] query='ChatGPT pekerjaan' items=48 new_rows=47 total_rows=1560 before=1672745949 empty_pages=0
+2026-05-19T15:20:32 [page] query='kecerdasan buatan pekerjaan' items=6 new_rows=6 total_rows=1566 before=1565935779 empty_pages=0
+2026-05-19T15:20:35 [page] query='AI replace jobs' items=100 new_rows=44 total_rows=1610 before=1747068886 empty_pages=0
+2026-05-19T15:20:38 [page] query='AI replacing jobs' items=100 new_rows=80 total_rows=1690 before=1746534366 empty_pages=0
+2026-05-19T15:20:43 [page] query='AI taking jobs' items=100 new_rows=91 total_rows=1781 before=1746694602 empty_pages=0
+2026-05-19T15:20:45 [page] query='AI take jobs' items=100 new_rows=48 total_rows=1829 before=1747271595 empty_pages=0
+2026-05-19T15:20:50 [page] query='AI job loss' items=100 new_rows=84 total_rows=1913 before=1746503832 empty_pages=0
+2026-05-19T15:20:54 [page] query='AI unemployment' items=100 new_rows=81 total_rows=1994 before=1746546946 empty_pages=0
+2026-05-19T15:20:58 [page] query='artificial intelligence jobs' items=100 new_rows=100 total_rows=2094 before=1745372910 empty_pages=0
+2026-05-19T15:21:07 [page] query='automation unemployment' items=100 new_rows=99 total_rows=2193 before=1745503693 empty_pages=0
+2026-05-19T15:21:11 [page] query='automation replace jobs' items=100 new_rows=82 total_rows=2275 before=1746289650 empty_pages=0
+2026-05-19T15:21:15 [page] query='ChatGPT replace jobs' items=100 new_rows=96 total_rows=2371 before=1744538002 empty_pages=0
+2026-05-19T15:21:18 [page] query='ChatGPT jobs' items=100 new_rows=86 total_rows=2457 before=1746675472 empty_pages=0
+2026-05-19T15:21:26 [page] query='ChatGPT job loss' items=100 new_rows=100 total_rows=2557 before=1743059208 empty_pages=0
+2026-05-19T15:21:30 [page] query='generative AI jobs' items=100 new_rows=93 total_rows=2650 before=1745911142 empty_pages=0
+2026-05-19T15:21:34 [page] query='AI layoffs' items=100 new_rows=87 total_rows=2737 before=1746635777 empty_pages=0
+2026-05-19T15:21:38 [page] query='AI workforce' items=100 new_rows=83 total_rows=2820 before=1746646611 empty_pages=0
+2026-05-19T15:21:43 [page] query='AI career' items=100 new_rows=92 total_rows=2912 before=1747252881 empty_pages=0
+2026-05-19T15:21:48 [page] query='robots replace jobs' items=100 new_rows=86 total_rows=2998 before=1746199368 empty_pages=0
+2026-05-19T15:21:50 [page] query='AI menggantikan pekerjaan' items=0 new_rows=0 total_rows=2998 before=1588592518 empty_pages=1
+2026-05-19T15:21:50 [page] query='ChatGPT pekerjaan' items=0 new_rows=0 total_rows=2998 before=1672745949 empty_pages=1
+2026-05-19T15:21:51 [page] query='kecerdasan buatan pekerjaan' items=0 new_rows=0 total_rows=2998 before=1565935779 empty_pages=1
+2026-05-19T15:21:56 [page] query='AI replace jobs' items=100 new_rows=51 total_rows=3049 before=1746771634 empty_pages=0
+2026-05-19T15:22:00 [page] query='AI replacing jobs' items=100 new_rows=76 total_rows=3125 before=1746370216 empty_pages=0
+2026-05-19T15:22:06 [page] query='AI taking jobs' items=100 new_rows=86 total_rows=3211 before=1746616382 empty_pages=0
+2026-05-19T15:22:11 [page] query='AI take jobs' items=100 new_rows=41 total_rows=3252 before=1747105473 empty_pages=0
+2026-05-19T15:22:17 [page] query='AI job loss' items=100 new_rows=90 total_rows=3342 before=1746307567 empty_pages=0
+2026-05-19T15:22:21 [page] query='AI unemployment' items=100 new_rows=82 total_rows=3424 before=1746307567 empty_pages=0
+2026-05-19T15:22:27 [page] query='artificial intelligence jobs' items=100 new_rows=98 total_rows=3522 before=1744458287 empty_pages=0
+2026-05-19T15:22:31 [page] query='automation unemployment' items=100 new_rows=99 total_rows=3621 before=1744626680 empty_pages=0
+2026-05-19T15:22:35 [page] query='automation replace jobs' items=100 new_rows=83 total_rows=3704 before=1746046106 empty_pages=0
+2026-05-19T15:22:47 [page] query='ChatGPT replace jobs' items=100 new_rows=93 total_rows=3797 before=1743364226 empty_pages=0
+2026-05-19T15:22:51 [page] query='ChatGPT jobs' items=100 new_rows=74 total_rows=3871 before=1746550844 empty_pages=0
+2026-05-19T15:22:59 [page] query='ChatGPT job loss' items=100 new_rows=100 total_rows=3971 before=1740496903 empty_pages=0
+2026-05-19T15:23:03 [page] query='generative AI jobs' items=100 new_rows=93 total_rows=4064 before=1745265534 empty_pages=0
+2026-05-19T15:23:07 [page] query='AI layoffs' items=100 new_rows=95 total_rows=4159 before=1746420837 empty_pages=0
+2026-05-19T15:23:11 [page] query='AI workforce' items=100 new_rows=81 total_rows=4240 before=1746514132 empty_pages=0
+2026-05-19T15:23:17 [page] query='AI career' items=100 new_rows=85 total_rows=4325 before=1747062533 empty_pages=0
+2026-05-19T15:23:22 [page] query='robots replace jobs' items=100 new_rows=86 total_rows=4411 before=1745934481 empty_pages=0
+2026-05-19T15:23:23 [page] query='AI menggantikan pekerjaan' items=0 new_rows=0 total_rows=4411 before=1588592518 empty_pages=2
+2026-05-19T15:23:24 [page] query='ChatGPT pekerjaan' items=0 new_rows=0 total_rows=4411 before=1672745949 empty_pages=2
+2026-05-19T15:23:25 [page] query='kecerdasan buatan pekerjaan' items=0 new_rows=0 total_rows=4411 before=1565935779 empty_pages=2
+2026-05-19T15:23:29 [page] query='AI replace jobs' items=100 new_rows=57 total_rows=4468 before=1746723851 empty_pages=0
+2026-05-19T15:23:36 [page] query='AI replacing jobs' items=100 new_rows=77 total_rows=4545 before=1746172126 empty_pages=0
+2026-05-19T15:23:39 [page] query='AI taking jobs' items=100 new_rows=80 total_rows=4625 before=1746509778 empty_pages=0
+2026-05-19T15:23:43 [page] query='AI take jobs' items=100 new_rows=45 total_rows=4670 before=1746894407 empty_pages=0
+2026-05-19T15:23:47 [page] query='AI job loss' items=100 new_rows=88 total_rows=4758 before=1746039381 empty_pages=0
+2026-05-19T15:23:50 [page] query='AI unemployment' items=100 new_rows=93 total_rows=4851 before=1746113040 empty_pages=0
+2026-05-19T15:23:57 [page] query='artificial intelligence jobs' items=100 new_rows=100 total_rows=4951 before=1743810523 empty_pages=0
+2026-05-19T15:24:12 [page] query='automation unemployment' items=100 new_rows=100 total_rows=5051 before=1744039745 empty_pages=0
+2026-05-19T15:24:18 [page] query='automation replace jobs' items=100 new_rows=82 total_rows=5133 before=1745731205 empty_pages=0
+2026-05-19T15:24:24 [page] query='ChatGPT replace jobs' items=100 new_rows=92 total_rows=5225 before=1741984050 empty_pages=0
+2026-05-19T15:24:27 [page] query='ChatGPT jobs' items=100 new_rows=74 total_rows=5299 before=1746412712 empty_pages=0
+2026-05-19T15:24:33 [page] query='ChatGPT job loss' items=100 new_rows=100 total_rows=5399 before=1738592778 empty_pages=0
+2026-05-19T15:24:40 [page] query='generative AI jobs' items=100 new_rows=95 total_rows=5494 before=1744681553 empty_pages=0
+2026-05-19T15:24:44 [page] query='AI layoffs' items=100 new_rows=92 total_rows=5586 before=1746200791 empty_pages=0
+2026-05-19T15:24:47 [page] query='AI workforce' items=100 new_rows=86 total_rows=5672 before=1746392357 empty_pages=0
+2026-05-19T15:24:50 [page] query='AI career' items=100 new_rows=87 total_rows=5759 before=1746842148 empty_pages=0
+2026-05-19T15:24:55 [page] query='robots replace jobs' items=100 new_rows=89 total_rows=5848 before=1745501587 empty_pages=0
+2026-05-19T15:24:56 [page] query='AI menggantikan pekerjaan' items=0 new_rows=0 total_rows=5848 before=1588592518 empty_pages=3
+2026-05-19T15:24:57 [page] query='ChatGPT pekerjaan' items=0 new_rows=0 total_rows=5848 before=1672745949 empty_pages=3
+2026-05-19T15:24:58 [page] query='kecerdasan buatan pekerjaan' items=0 new_rows=0 total_rows=5848 before=1565935779 empty_pages=3
+2026-05-19T15:25:01 [page] query='AI replace jobs' items=100 new_rows=57 total_rows=5905 before=1746685097 empty_pages=0
+2026-05-19T15:25:05 [page] query='AI replacing jobs' items=100 new_rows=75 total_rows=5980 before=1746009599 empty_pages=0
+2026-05-19T15:25:11 [page] query='AI taking jobs' items=100 new_rows=84 total_rows=6064 before=1746406729 empty_pages=0
+2026-05-19T15:25:31 [page] query='AI take jobs' items=100 new_rows=56 total_rows=6120 before=1746772633 empty_pages=0
+2026-05-19T15:25:37 [page] query='AI job loss' items=100 new_rows=90 total_rows=6210 before=1745827728 empty_pages=0
+2026-05-19T15:25:43 [page] query='AI unemployment' items=100 new_rows=83 total_rows=6293 before=1745929126 empty_pages=0
+2026-05-19T15:25:49 [page] query='artificial intelligence jobs' items=100 new_rows=97 total_rows=6390 before=1743321993 empty_pages=0
+2026-05-19T15:25:53 [page] query='automation unemployment' items=100 new_rows=99 total_rows=6489 before=1743650226 empty_pages=0
+2026-05-19T15:25:58 [page] query='automation replace jobs' items=100 new_rows=84 total_rows=6573 before=1745416048 empty_pages=0
+2026-05-19T15:26:24 [page] query='ChatGPT replace jobs' items=100 new_rows=93 total_rows=6666 before=1740513438 empty_pages=0
+2026-05-19T15:26:35 [page] query='ChatGPT jobs' items=100 new_rows=84 total_rows=6750 before=1746271751 empty_pages=0
+2026-05-19T15:26:59 [page] query='ChatGPT job loss' items=100 new_rows=96 total_rows=6846 before=1736627811 empty_pages=0
+2026-05-19T15:27:16 [page] query='generative AI jobs' items=100 new_rows=97 total_rows=6943 before=1744130705 empty_pages=0
+2026-05-19T15:27:25 [page] query='AI layoffs' items=100 new_rows=91 total_rows=7034 before=1746057126 empty_pages=0
+2026-05-19T15:27:38 [page] query='AI workforce' items=100 new_rows=89 total_rows=7123 before=1746240322 empty_pages=0
+2026-05-19T15:27:51 [page] query='AI career' items=100 new_rows=87 total_rows=7210 before=1746764739 empty_pages=0
+2026-05-19T15:28:06 [page] query='robots replace jobs' items=100 new_rows=89 total_rows=7299 before=1745117613 empty_pages=0
+2026-05-19T15:28:12 [page] query='AI menggantikan pekerjaan' items=0 new_rows=0 total_rows=7299 before=1588592518 empty_pages=4
+2026-05-19T15:28:14 [page] query='ChatGPT pekerjaan' items=0 new_rows=0 total_rows=7299 before=1672745949 empty_pages=4
+2026-05-19T15:28:17 [page] query='kecerdasan buatan pekerjaan' items=0 new_rows=0 total_rows=7299 before=1565935779 empty_pages=4
+2026-05-19T15:28:28 [page] query='AI replace jobs' items=100 new_rows=44 total_rows=7343 before=1746633150 empty_pages=0
+2026-05-19T15:28:45 [page] query='AI replacing jobs' items=100 new_rows=80 total_rows=7423 before=1745814283 empty_pages=0
+2026-05-19T15:28:51 [page] query='AI taking jobs' items=100 new_rows=89 total_rows=7512 before=1746307516 empty_pages=0
+2026-05-19T15:28:56 [page] query='AI take jobs' items=100 new_rows=54 total_rows=7566 before=1746738349 empty_pages=0
+2026-05-19T15:29:01 [page] query='AI job loss' items=100 new_rows=91 total_rows=7657 before=1745507827 empty_pages=0
+2026-05-19T15:29:05 [page] query='AI unemployment' items=100 new_rows=82 total_rows=7739 before=1745689318 empty_pages=0
+2026-05-19T15:29:19 [page] query='artificial intelligence jobs' items=100 new_rows=97 total_rows=7836 before=1742591685 empty_pages=0
+2026-05-19T15:29:38 [page] query='automation unemployment' items=100 new_rows=95 total_rows=7931 before=1743060063 empty_pages=0
+2026-05-19T15:29:54 [page] query='automation replace jobs' items=100 new_rows=73 total_rows=8004 before=1745100240 empty_pages=0
+2026-05-19T15:30:09 [page] query='ChatGPT replace jobs' items=100 new_rows=95 total_rows=8099 before=1739206201 empty_pages=0
+2026-05-19T15:30:20 [page] query='ChatGPT jobs' items=100 new_rows=83 total_rows=8182 before=1746120840 empty_pages=0
+2026-05-19T15:30:47 [page] query='ChatGPT job loss' items=100 new_rows=91 total_rows=8273 before=1732864232 empty_pages=0
+2026-05-19T15:31:00 [page] query='generative AI jobs' items=100 new_rows=98 total_rows=8371 before=1743674813 empty_pages=0
+2026-05-19T15:31:10 [page] query='AI layoffs' items=100 new_rows=91 total_rows=8462 before=1745927227 empty_pages=0
+2026-05-19T15:31:19 [page] query='AI workforce' items=100 new_rows=84 total_rows=8546 before=1746125760 empty_pages=0
+2026-05-19T15:31:34 [page] query='AI career' items=100 new_rows=95 total_rows=8641 before=1746735419 empty_pages=0
+2026-05-19T15:31:45 [page] query='robots replace jobs' items=100 new_rows=97 total_rows=8738 before=1744683933 empty_pages=0
+2026-05-19T15:31:50 [page] query='AI menggantikan pekerjaan' items=0 new_rows=0 total_rows=8738 before=1588592518 empty_pages=5
+2026-05-19T15:31:52 [page] query='ChatGPT pekerjaan' items=0 new_rows=0 total_rows=8738 before=1672745949 empty_pages=5
+2026-05-19T15:31:54 [page] query='kecerdasan buatan pekerjaan' items=0 new_rows=0 total_rows=8738 before=1565935779 empty_pages=5
+2026-05-19T15:32:03 [page] query='AI replace jobs' items=100 new_rows=52 total_rows=8790 before=1746590003 empty_pages=0
+2026-05-19T15:32:11 [page] query='AI replacing jobs' items=100 new_rows=79 total_rows=8869 before=1745510407 empty_pages=0
+2026-05-19T15:32:23 [page] query='AI taking jobs' items=100 new_rows=81 total_rows=8950 before=1746206988 empty_pages=0
+2026-05-19T15:32:31 [page] query='AI take jobs' items=100 new_rows=64 total_rows=9014 before=1746716013 empty_pages=0
+2026-05-19T15:32:38 [page] query='AI job loss' items=100 new_rows=86 total_rows=9100 before=1745273710 empty_pages=0
+2026-05-19T15:32:43 [page] query='AI unemployment' items=100 new_rows=88 total_rows=9188 before=1745475349 empty_pages=0
+2026-05-19T15:32:47 [page] query='artificial intelligence jobs' items=100 new_rows=100 total_rows=9288 before=1741665007 empty_pages=0
+2026-05-19T15:32:51 [page] query='automation unemployment' items=100 new_rows=100 total_rows=9388 before=1742243476 empty_pages=0
+2026-05-19T15:32:57 [page] query='automation replace jobs' items=100 new_rows=82 total_rows=9470 before=1744733983 empty_pages=0
+2026-05-19T15:33:19 [page] query='ChatGPT replace jobs' items=100 new_rows=96 total_rows=9566 before=1737911959 empty_pages=0
+2026-05-19T15:33:23 [page] query='ChatGPT jobs' items=100 new_rows=73 total_rows=9639 before=1746000173 empty_pages=0
+2026-05-19T15:33:32 [page] query='ChatGPT job loss' items=100 new_rows=95 total_rows=9734 before=1728852425 empty_pages=0
+2026-05-19T15:33:39 [page] query='generative AI jobs' items=100 new_rows=99 total_rows=9833 before=1743365668 empty_pages=0
+2026-05-19T15:33:48 [page] query='AI layoffs' items=100 new_rows=89 total_rows=9922 before=1745650260 empty_pages=0
+2026-05-19T15:33:53 [page] query='AI workforce' items=100 new_rows=83 total_rows=10005 before=1746033551 empty_pages=0
+2026-05-19T15:33:57 [page] query='AI career' items=100 new_rows=90 total_rows=10095 before=1746715181 empty_pages=0
+2026-05-19T15:34:01 [page] query='robots replace jobs' items=100 new_rows=93 total_rows=10188 before=1744408320 empty_pages=0
+2026-05-19T15:34:07 [page] query='AI replace jobs' items=100 new_rows=57 total_rows=10245 before=1746545006 empty_pages=0
+2026-05-19T15:34:12 [page] query='AI replacing jobs' items=100 new_rows=76 total_rows=10321 before=1745334621 empty_pages=0
+2026-05-19T15:34:20 [page] query='AI taking jobs' items=100 new_rows=89 total_rows=10410 before=1746111687 empty_pages=0
+2026-05-19T15:34:25 [page] query='AI take jobs' items=100 new_rows=58 total_rows=10468 before=1746685115 empty_pages=0
+2026-05-19T15:34:32 [page] query='AI job loss' items=100 new_rows=91 total_rows=10559 before=1744995679 empty_pages=0
+2026-05-19T15:34:58 [page] query='AI unemployment' items=100 new_rows=81 total_rows=10640 before=1745263644 empty_pages=0
+2026-05-19T15:35:11 [page] query='artificial intelligence jobs' items=100 new_rows=96 total_rows=10736 before=1740752046 empty_pages=0
+2026-05-19T15:35:20 [page] query='automation unemployment' items=100 new_rows=100 total_rows=10836 before=1741470063 empty_pages=0
+2026-05-19T15:35:53 [page] query='automation replace jobs' items=100 new_rows=81 total_rows=10917 before=1744402469 empty_pages=0
+2026-05-19T15:36:10 [page] query='ChatGPT replace jobs' items=100 new_rows=95 total_rows=11012 before=1736877273 empty_pages=0
+2026-05-19T15:36:30 [page] query='ChatGPT jobs' items=100 new_rows=81 total_rows=11093 before=1745884493 empty_pages=0
+2026-05-19T15:36:58 [page] query='ChatGPT job loss' items=100 new_rows=93 total_rows=11186 before=1724215568 empty_pages=0
+2026-05-19T15:37:14 [page] query='generative AI jobs' items=100 new_rows=96 total_rows=11282 before=1743178053 empty_pages=0
+2026-05-19T15:37:25 [page] query='AI layoffs' items=100 new_rows=96 total_rows=11378 before=1745434336 empty_pages=0
+2026-05-19T15:41:49 [start] method=pullpush-comment-search queries=20 target_raw=15000 existing_rows=11378 output=/Users/imamhudzaifah/Documents/Semester 5/Semester 6/Data Mining/DataMining-TugasAkhir/data/raw/reddit_comments_raw.csv
+2026-05-19T15:42:12 [page] query='AI replace jobs' items=100 new_rows=47 total_rows=11425 before=1746496666 empty_pages=0
+2026-05-19T15:42:30 [page] query='AI replacing jobs' items=100 new_rows=79 total_rows=11504 before=1745171849 empty_pages=0
+2026-05-19T15:42:49 [page] query='AI taking jobs' items=100 new_rows=75 total_rows=11579 before=1746034825 empty_pages=0
+2026-05-19T15:43:07 [page] query='AI take jobs' items=100 new_rows=54 total_rows=11633 before=1746655687 empty_pages=0
+2026-05-19T15:43:26 [page] query='AI job loss' items=100 new_rows=92 total_rows=11725 before=1744728008 empty_pages=0
+2026-05-19T15:43:36 [page] query='AI unemployment' items=100 new_rows=87 total_rows=11812 before=1744982395 empty_pages=0
+2026-05-19T15:43:48 [page] query='artificial intelligence jobs' items=100 new_rows=99 total_rows=11911 before=1740087208 empty_pages=0
+2026-05-19T15:43:53 [page] query='automation unemployment' items=100 new_rows=98 total_rows=12009 before=1740527763 empty_pages=0
+2026-05-19T15:44:05 [page] query='automation replace jobs' items=100 new_rows=91 total_rows=12100 before=1744187947 empty_pages=0
+2026-05-19T15:44:16 [page] query='ChatGPT replace jobs' items=100 new_rows=93 total_rows=12193 before=1735660251 empty_pages=0
+2026-05-19T15:44:19 [page] query='ChatGPT jobs' items=100 new_rows=89 total_rows=12282 before=1745711845 empty_pages=0
+2026-05-19T15:44:28 [page] query='ChatGPT job loss' items=100 new_rows=96 total_rows=12378 before=1718786584 empty_pages=0
+2026-05-19T15:44:33 [page] query='generative AI jobs' items=100 new_rows=94 total_rows=12472 before=1742664787 empty_pages=0
+2026-05-19T15:44:37 [page] query='AI layoffs' items=100 new_rows=88 total_rows=12560 before=1745273984 empty_pages=0
+2026-05-19T15:44:40 [page] query='AI workforce' items=100 new_rows=83 total_rows=12643 before=1745931160 empty_pages=0
+2026-05-19T15:44:44 [page] query='AI career' items=100 new_rows=86 total_rows=12729 before=1746688439 empty_pages=0
+2026-05-19T15:44:49 [page] query='robots replace jobs' items=100 new_rows=83 total_rows=12812 before=1744152111 empty_pages=0
+2026-05-19T15:44:52 [page] query='AI replace jobs' items=100 new_rows=45 total_rows=12857 before=1746457358 empty_pages=0
+2026-05-19T15:44:56 [page] query='AI replacing jobs' items=100 new_rows=80 total_rows=12937 before=1744893294 empty_pages=0
+2026-05-19T15:45:00 [page] query='AI taking jobs' items=100 new_rows=84 total_rows=13021 before=1745930343 empty_pages=0
+2026-05-19T15:45:04 [page] query='AI take jobs' items=100 new_rows=55 total_rows=13076 before=1746634507 empty_pages=0
+2026-05-19T15:45:09 [page] query='AI job loss' items=100 new_rows=88 total_rows=13164 before=1744492909 empty_pages=0
+2026-05-19T15:45:13 [page] query='AI unemployment' items=100 new_rows=86 total_rows=13250 before=1744734369 empty_pages=0
+2026-05-19T15:45:16 [page] query='artificial intelligence jobs' items=100 new_rows=99 total_rows=13349 before=1739228236 empty_pages=0
+2026-05-19T15:45:29 [page] query='automation unemployment' items=100 new_rows=99 total_rows=13448 before=1739706724 empty_pages=0
+2026-05-19T15:45:36 [page] query='automation replace jobs' items=100 new_rows=87 total_rows=13535 before=1744026084 empty_pages=0
+2026-05-19T15:45:43 [page] query='ChatGPT replace jobs' items=100 new_rows=87 total_rows=13622 before=1733652088 empty_pages=0
+2026-05-19T15:45:48 [page] query='ChatGPT jobs' items=100 new_rows=85 total_rows=13707 before=1745563112 empty_pages=0
+2026-05-19T15:45:57 [page] query='ChatGPT job loss' items=100 new_rows=99 total_rows=13806 before=1711252634 empty_pages=0
+2026-05-19T15:46:03 [page] query='generative AI jobs' items=100 new_rows=93 total_rows=13899 before=1741980596 empty_pages=0
+2026-05-19T15:46:36 [page] query='AI layoffs' items=100 new_rows=94 total_rows=13993 before=1744994612 empty_pages=0
+2026-05-19T15:46:45 [page] query='AI workforce' items=100 new_rows=93 total_rows=14086 before=1745754370 empty_pages=0
+2026-05-19T15:46:58 [page] query='AI career' items=100 new_rows=93 total_rows=14179 before=1746664416 empty_pages=0
+2026-05-19T15:47:23 [page] query='robots replace jobs' items=100 new_rows=87 total_rows=14266 before=1743951301 empty_pages=0
+2026-05-19T15:47:49 [page] query='AI replace jobs' items=100 new_rows=56 total_rows=14322 before=1746404647 empty_pages=0
+2026-05-19T15:48:17 [page] query='AI replacing jobs' items=100 new_rows=75 total_rows=14397 before=1744611377 empty_pages=0
+2026-05-19T15:48:49 [page] query='AI taking jobs' items=100 new_rows=86 total_rows=14483 before=1745808035 empty_pages=0
+2026-05-19T15:49:16 [page] query='AI take jobs' items=100 new_rows=52 total_rows=14535 before=1746621914 empty_pages=0
+2026-05-19T15:49:50 [page] query='AI job loss' items=100 new_rows=93 total_rows=14628 before=1744238980 empty_pages=0
+2026-05-19T15:50:02 [page] query='AI unemployment' items=100 new_rows=88 total_rows=14716 before=1744512290 empty_pages=0
+2026-05-19T15:50:21 [page] query='artificial intelligence jobs' items=100 new_rows=100 total_rows=14816 before=1738541412 empty_pages=0
+2026-05-19T15:50:26 [page] query='automation unemployment' items=100 new_rows=95 total_rows=14911 before=1738883872 empty_pages=0
+2026-05-19T15:50:47 [page] query='automation replace jobs' items=100 new_rows=88 total_rows=14999 before=1743805251 empty_pages=0
+2026-05-19T15:51:03 [page] query='ChatGPT replace jobs' items=100 new_rows=1 total_rows=15000 before=1731697965 empty_pages=0
+2026-05-19T15:51:03 [finish] final_rows=15000 new_rows=3622 output=/Users/imamhudzaifah/Documents/Semester 5/Semester 6/Data Mining/DataMining-TugasAkhir/data/raw/reddit_comments_raw.csv
